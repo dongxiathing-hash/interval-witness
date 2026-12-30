@@ -1,0 +1,2114 @@
+[
+  {
+    "page": 1,
+    "expected": "[-8,7]",
+    "ink": "[-8,7]",
+    "ink_status": "ok",
+    "caption": "[-8,7]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 2,
+    "expected": "(-5/2,7/2]",
+    "ink": "(-5/2,7/2]",
+    "ink_status": "ok",
+    "caption": "(-5/2,7/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 3,
+    "expected": "[-9/2,3/2]",
+    "ink": "[-9/2,3/2]",
+    "ink_status": "ok",
+    "caption": "[-9/2,3/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 4,
+    "expected": "(-5/2,5/2)",
+    "ink": "[-5/2,5/2)",
+    "ink_status": "ok",
+    "caption": "(-5/2,5/2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "-5/2",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 5,
+    "expected": "(-7/2,5/2]",
+    "ink": "(-7/2,9/2]",
+    "ink_status": "ok",
+    "caption": "(-7/2,5/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "9/2",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 6,
+    "expected": "[-7/2,1/2)",
+    "ink": "[-7/2,1/2)",
+    "ink_status": "ok",
+    "caption": "(-7/2,1/2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-7/2",
+      "source_contains": true,
+      "observed_contains": false
+    }
+  },
+  {
+    "page": 7,
+    "expected": "(-7,-1]",
+    "ink": "(-7,-1]",
+    "ink_status": "ok",
+    "caption": "(-17/2,-1]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-7",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 8,
+    "expected": "[-3/2,3/2)",
+    "ink": "(-3/2,3/2)",
+    "ink_status": "ok",
+    "caption": "(-3/2,3/2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-3/2",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": {
+      "x": "-3/2",
+      "source_contains": true,
+      "observed_contains": false
+    }
+  },
+  {
+    "page": 9,
+    "expected": "[-9/2,-3)",
+    "ink": "(-9/2,-3)",
+    "ink_status": "ok",
+    "caption": "[-5,-3)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-9/2",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": {
+      "x": "-5",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 10,
+    "expected": "[-4,4)",
+    "ink": null,
+    "ink_status": "expected two endpoint rings; observed 1",
+    "caption": "[-4,4)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 11,
+    "expected": "[1,11/2]",
+    "ink": "[1,11/2]",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "ambiguous",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 12,
+    "expected": "[-1,3)",
+    "ink": "[-1,3)",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "missing",
+    "engines_agree": true,
+    "decision": "RESTORE_TEXT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 13,
+    "expected": "(-5,10)",
+    "ink": "(-5,10)",
+    "ink_status": "ok",
+    "caption": "(-5,10)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 14,
+    "expected": "[-10,2]",
+    "ink": "[-10,2]",
+    "ink_status": "ok",
+    "caption": "[-10,2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 15,
+    "expected": "[0,8]",
+    "ink": "[0,8]",
+    "ink_status": "ok",
+    "caption": "[0,8]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 16,
+    "expected": "(-4,1]",
+    "ink": "[-4,1]",
+    "ink_status": "ok",
+    "caption": "(-4,1]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "-4",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 17,
+    "expected": "(-4,-5/2]",
+    "ink": "(-4,-2]",
+    "ink_status": "ok",
+    "caption": "(-4,-5/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "-2",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 18,
+    "expected": "[-2,4]",
+    "ink": "[-2,4]",
+    "ink_status": "ok",
+    "caption": "(-2,4]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-2",
+      "source_contains": true,
+      "observed_contains": false
+    }
+  },
+  {
+    "page": 19,
+    "expected": "[-4,11)",
+    "ink": "[-4,11)",
+    "ink_status": "ok",
+    "caption": "[-7,11)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-7",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 20,
+    "expected": "[-9/2,6)",
+    "ink": "(-9/2,6)",
+    "ink_status": "ok",
+    "caption": "(-9/2,6)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-9/2",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": {
+      "x": "-9/2",
+      "source_contains": true,
+      "observed_contains": false
+    }
+  },
+  {
+    "page": 21,
+    "expected": "(-1,6]",
+    "ink": "[-1,6]",
+    "ink_status": "ok",
+    "caption": "(-2,6]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-1",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": {
+      "x": "-1",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 22,
+    "expected": "(-5/2,7/2)",
+    "ink": null,
+    "ink_status": "expected two endpoint rings; observed 1",
+    "caption": "(-5/2,7/2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 23,
+    "expected": "[-9/2,-1/2)",
+    "ink": "[-9/2,-1/2)",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "ambiguous",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 24,
+    "expected": "[-9,6)",
+    "ink": "[-9,6)",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "missing",
+    "engines_agree": true,
+    "decision": "RESTORE_TEXT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 25,
+    "expected": "(-5/2,15/2]",
+    "ink": "(-5/2,15/2]",
+    "ink_status": "ok",
+    "caption": "(-5/2,15/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 26,
+    "expected": "(-7/2,17/2]",
+    "ink": "(-7/2,17/2]",
+    "ink_status": "ok",
+    "caption": "(-7/2,17/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 27,
+    "expected": "(-8,0]",
+    "ink": "(-8,0]",
+    "ink_status": "ok",
+    "caption": "(-8,0]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 28,
+    "expected": "(-2,3)",
+    "ink": "[-2,3)",
+    "ink_status": "ok",
+    "caption": "(-2,3)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "-2",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 29,
+    "expected": "[-5,13]",
+    "ink": "[-5,16]",
+    "ink_status": "ok",
+    "caption": "[-5,13]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "16",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 30,
+    "expected": "(-17/2,-7)",
+    "ink": "(-17/2,-7)",
+    "ink_status": "ok",
+    "caption": "[-17/2,-7)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-17/2",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 31,
+    "expected": "(-3,6)",
+    "ink": "(-3,6)",
+    "ink_status": "ok",
+    "caption": "(-9/2,6)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-3",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 32,
+    "expected": "[-2,4)",
+    "ink": "(-2,4)",
+    "ink_status": "ok",
+    "caption": "(-2,4)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-2",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": {
+      "x": "-2",
+      "source_contains": true,
+      "observed_contains": false
+    }
+  },
+  {
+    "page": 33,
+    "expected": "(-3,1)",
+    "ink": "[-3,1)",
+    "ink_status": "ok",
+    "caption": "(-4,1)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-3",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": {
+      "x": "-3",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 34,
+    "expected": "(-3,3)",
+    "ink": null,
+    "ink_status": "expected two endpoint rings; observed 1",
+    "caption": "(-3,3)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 35,
+    "expected": "(0,15]",
+    "ink": "(0,15]",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "ambiguous",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 36,
+    "expected": "(-3,-1)",
+    "ink": "(-3,-1)",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "missing",
+    "engines_agree": true,
+    "decision": "RESTORE_TEXT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 37,
+    "expected": "[-1,9]",
+    "ink": "[-1,9]",
+    "ink_status": "ok",
+    "caption": "[-1,9]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 38,
+    "expected": "[-11/2,5]",
+    "ink": "[-11/2,5]",
+    "ink_status": "ok",
+    "caption": "[-11/2,5]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 39,
+    "expected": "(1/2,25/2]",
+    "ink": "(1/2,25/2]",
+    "ink_status": "ok",
+    "caption": "(1/2,25/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 40,
+    "expected": "(-1,7)",
+    "ink": "[-1,7)",
+    "ink_status": "ok",
+    "caption": "(-1,7)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "-1",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 41,
+    "expected": "[-5/2,13/2]",
+    "ink": "[-5/2,8]",
+    "ink_status": "ok",
+    "caption": "[-5/2,13/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "8",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 42,
+    "expected": "(-9/2,3/2]",
+    "ink": "(-9/2,3/2]",
+    "ink_status": "ok",
+    "caption": "[-9/2,3/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-9/2",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 43,
+    "expected": "(-7,1/2]",
+    "ink": "(-7,1/2]",
+    "ink_status": "ok",
+    "caption": "(-17/2,1/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-7",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 44,
+    "expected": "(5/2,29/2]",
+    "ink": "[5/2,29/2]",
+    "ink_status": "ok",
+    "caption": "[5/2,29/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "5/2",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": {
+      "x": "5/2",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 45,
+    "expected": "(1/2,13/2]",
+    "ink": "[1/2,13/2]",
+    "ink_status": "ok",
+    "caption": "(-3/2,13/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "1/2",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": {
+      "x": "1/2",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 46,
+    "expected": "[-13/2,-4)",
+    "ink": null,
+    "ink_status": "expected two endpoint rings; observed 1",
+    "caption": "[-13/2,-4)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 47,
+    "expected": "[-12,-9)",
+    "ink": "[-12,-9)",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "ambiguous",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 48,
+    "expected": "(-5/2,9/2)",
+    "ink": "(-5/2,9/2)",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "missing",
+    "engines_agree": true,
+    "decision": "RESTORE_TEXT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 49,
+    "expected": "[-11/2,1/2)",
+    "ink": "[-11/2,1/2)",
+    "ink_status": "ok",
+    "caption": "[-11/2,1/2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 50,
+    "expected": "(-5,4)",
+    "ink": "(-5,4)",
+    "ink_status": "ok",
+    "caption": "(-5,4)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 51,
+    "expected": "[-6,-3]",
+    "ink": "[-6,-3]",
+    "ink_status": "ok",
+    "caption": "[-6,-3]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 52,
+    "expected": "[-1/2,17/2]",
+    "ink": "(-1/2,17/2]",
+    "ink_status": "ok",
+    "caption": "[-1/2,17/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "-1/2",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 53,
+    "expected": "(-11,-19/2)",
+    "ink": "(-11,-9)",
+    "ink_status": "ok",
+    "caption": "(-11,-19/2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "-19/2",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 54,
+    "expected": "(-12,-8]",
+    "ink": "(-12,-8]",
+    "ink_status": "ok",
+    "caption": "[-12,-8]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-12",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 55,
+    "expected": "[-6,3/2]",
+    "ink": "[-6,3/2]",
+    "ink_status": "ok",
+    "caption": "[-15/2,3/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-15/2",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 56,
+    "expected": "[-3/2,1/2)",
+    "ink": "(-3/2,1/2)",
+    "ink_status": "ok",
+    "caption": "(-3/2,1/2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-3/2",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": {
+      "x": "-3/2",
+      "source_contains": true,
+      "observed_contains": false
+    }
+  },
+  {
+    "page": 57,
+    "expected": "[1,10]",
+    "ink": "(1,10]",
+    "ink_status": "ok",
+    "caption": "[-2,10]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "1",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": {
+      "x": "-2",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 58,
+    "expected": "(-1,4]",
+    "ink": null,
+    "ink_status": "expected two endpoint rings; observed 1",
+    "caption": "(-1,4]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 59,
+    "expected": "[-4,1]",
+    "ink": "[-4,1]",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "ambiguous",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 60,
+    "expected": "[-9,-6]",
+    "ink": "[-9,-6]",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "missing",
+    "engines_agree": true,
+    "decision": "RESTORE_TEXT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 61,
+    "expected": "(-3/2,15/2]",
+    "ink": "(-3/2,15/2]",
+    "ink_status": "ok",
+    "caption": "(-3/2,15/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 62,
+    "expected": "[-9/2,-2)",
+    "ink": "[-9/2,-2)",
+    "ink_status": "ok",
+    "caption": "[-9/2,-2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 63,
+    "expected": "[-2,4)",
+    "ink": "[-2,4)",
+    "ink_status": "ok",
+    "caption": "[-2,4)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 64,
+    "expected": "(-5,0)",
+    "ink": "[-5,0)",
+    "ink_status": "ok",
+    "caption": "(-5,0)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "-5",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 65,
+    "expected": "(0,12)",
+    "ink": "(0,15)",
+    "ink_status": "ok",
+    "caption": "(0,12)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "12",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 66,
+    "expected": "[-5,-1]",
+    "ink": "[-5,-1]",
+    "ink_status": "ok",
+    "caption": "(-5,-1]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-5",
+      "source_contains": true,
+      "observed_contains": false
+    }
+  },
+  {
+    "page": 67,
+    "expected": "[-1,8]",
+    "ink": "[-1,8]",
+    "ink_status": "ok",
+    "caption": "[-5/2,8]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-5/2",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 68,
+    "expected": "(-1,7/2)",
+    "ink": "[-1,7/2)",
+    "ink_status": "ok",
+    "caption": "[-1,7/2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-1",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": {
+      "x": "-1",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 69,
+    "expected": "[1/2,13/2]",
+    "ink": "(1/2,13/2]",
+    "ink_status": "ok",
+    "caption": "[-5/2,13/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "1/2",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": {
+      "x": "-5/2",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 70,
+    "expected": "[-11,-6]",
+    "ink": null,
+    "ink_status": "expected two endpoint rings; observed 1",
+    "caption": "[-11,-6]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 71,
+    "expected": "[0,12]",
+    "ink": "[0,12]",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "ambiguous",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 72,
+    "expected": "(-1,4]",
+    "ink": "(-1,4]",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "missing",
+    "engines_agree": true,
+    "decision": "RESTORE_TEXT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 73,
+    "expected": "[-6,6)",
+    "ink": "[-6,6)",
+    "ink_status": "ok",
+    "caption": "[-6,6)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 74,
+    "expected": "(0,6]",
+    "ink": "(0,6]",
+    "ink_status": "ok",
+    "caption": "(0,6]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 75,
+    "expected": "[-6,-7/2]",
+    "ink": "[-6,-7/2]",
+    "ink_status": "ok",
+    "caption": "[-6,-7/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 76,
+    "expected": "(-11/2,-3]",
+    "ink": "[-11/2,-3]",
+    "ink_status": "ok",
+    "caption": "(-11/2,-3]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "-11/2",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 77,
+    "expected": "(-7,-4]",
+    "ink": "(-7,-7/2]",
+    "ink_status": "ok",
+    "caption": "(-7,-4]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "-7/2",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 78,
+    "expected": "(-10,-7)",
+    "ink": "(-10,-7)",
+    "ink_status": "ok",
+    "caption": "[-10,-7)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-10",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 79,
+    "expected": "(-7/2,-1]",
+    "ink": "(-7/2,-1]",
+    "ink_status": "ok",
+    "caption": "(-4,-1]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-7/2",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 80,
+    "expected": "[-23/2,-10]",
+    "ink": "(-23/2,-10]",
+    "ink_status": "ok",
+    "caption": "(-23/2,-10]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-23/2",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": {
+      "x": "-23/2",
+      "source_contains": true,
+      "observed_contains": false
+    }
+  },
+  {
+    "page": 81,
+    "expected": "[-9/2,-2)",
+    "ink": "(-9/2,-2)",
+    "ink_status": "ok",
+    "caption": "[-5,-2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-9/2",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": {
+      "x": "-5",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 82,
+    "expected": "[-5/2,0)",
+    "ink": null,
+    "ink_status": "expected two endpoint rings; observed 1",
+    "caption": "[-5/2,0)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 83,
+    "expected": "[-1,3)",
+    "ink": "[-1,3)",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "ambiguous",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 84,
+    "expected": "(1/2,43/2]",
+    "ink": "(1/2,43/2]",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "missing",
+    "engines_agree": true,
+    "decision": "RESTORE_TEXT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 85,
+    "expected": "[-4,1/2]",
+    "ink": "[-4,1/2]",
+    "ink_status": "ok",
+    "caption": "[-4,1/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 86,
+    "expected": "(-5/2,7/2]",
+    "ink": "(-5/2,7/2]",
+    "ink_status": "ok",
+    "caption": "(-5/2,7/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 87,
+    "expected": "(-3/2,2]",
+    "ink": "(-3/2,2]",
+    "ink_status": "ok",
+    "caption": "(-3/2,2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 88,
+    "expected": "[0,8]",
+    "ink": "(0,8]",
+    "ink_status": "ok",
+    "caption": "[0,8]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "0",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 89,
+    "expected": "[1/2,5]",
+    "ink": "[1/2,13/2]",
+    "ink_status": "ok",
+    "caption": "[1/2,5]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "13/2",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 90,
+    "expected": "(-9,-3)",
+    "ink": "(-9,-3)",
+    "ink_status": "ok",
+    "caption": "[-9,-3)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-9",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 91,
+    "expected": "[-8,-5)",
+    "ink": "[-8,-5)",
+    "ink_status": "ok",
+    "caption": "[-9,-5)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-9",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 92,
+    "expected": "(-3,-1)",
+    "ink": "[-3,-1)",
+    "ink_status": "ok",
+    "caption": "[-3,-1)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-3",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": {
+      "x": "-3",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 93,
+    "expected": "(-4,-1)",
+    "ink": "[-4,-1)",
+    "ink_status": "ok",
+    "caption": "(-5,-1)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-4",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": {
+      "x": "-4",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 94,
+    "expected": "(-3/2,3/2]",
+    "ink": null,
+    "ink_status": "expected two endpoint rings; observed 1",
+    "caption": "(-3/2,3/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 95,
+    "expected": "[-1/2,19/2]",
+    "ink": "[-1/2,19/2]",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "ambiguous",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 96,
+    "expected": "[2,6)",
+    "ink": "[2,6)",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "missing",
+    "engines_agree": true,
+    "decision": "RESTORE_TEXT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 97,
+    "expected": "[-8,-4)",
+    "ink": "[-8,-4)",
+    "ink_status": "ok",
+    "caption": "[-8,-4)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 98,
+    "expected": "(0,12)",
+    "ink": "(0,12)",
+    "ink_status": "ok",
+    "caption": "(0,12)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 99,
+    "expected": "(-8,7]",
+    "ink": "(-8,7]",
+    "ink_status": "ok",
+    "caption": "(-8,7]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 100,
+    "expected": "(-3,3]",
+    "ink": "[-3,3]",
+    "ink_status": "ok",
+    "caption": "(-3,3]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "-3",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 101,
+    "expected": "[-5,0]",
+    "ink": "[-5,1]",
+    "ink_status": "ok",
+    "caption": "[-5,0]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "1",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 102,
+    "expected": "(-5,2)",
+    "ink": "(-5,2)",
+    "ink_status": "ok",
+    "caption": "[-5,2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-5",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 103,
+    "expected": "[-1,4)",
+    "ink": "[-1,4)",
+    "ink_status": "ok",
+    "caption": "[-2,4)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-2",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 104,
+    "expected": "[-1,3)",
+    "ink": "(-1,3)",
+    "ink_status": "ok",
+    "caption": "(-1,3)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-1",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": {
+      "x": "-1",
+      "source_contains": true,
+      "observed_contains": false
+    }
+  },
+  {
+    "page": 105,
+    "expected": "(-7/2,3/2)",
+    "ink": "[-7/2,3/2)",
+    "ink_status": "ok",
+    "caption": "(-9/2,3/2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-7/2",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": {
+      "x": "-7/2",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 106,
+    "expected": "(-5,-3]",
+    "ink": null,
+    "ink_status": "expected two endpoint rings; observed 1",
+    "caption": "(-5,-3]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 107,
+    "expected": "[1/2,25/2)",
+    "ink": "[1/2,25/2)",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "ambiguous",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 108,
+    "expected": "(-1,5)",
+    "ink": "(-1,5)",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "missing",
+    "engines_agree": true,
+    "decision": "RESTORE_TEXT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 109,
+    "expected": "(-2,8)",
+    "ink": "(-2,8)",
+    "ink_status": "ok",
+    "caption": "(-2,8)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 110,
+    "expected": "[-1/2,17/2]",
+    "ink": "[-1/2,17/2]",
+    "ink_status": "ok",
+    "caption": "[-1/2,17/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 111,
+    "expected": "[-9/2,-3/2)",
+    "ink": "[-9/2,-3/2)",
+    "ink_status": "ok",
+    "caption": "[-9/2,-3/2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 112,
+    "expected": "[-11/2,1/2]",
+    "ink": "(-11/2,1/2]",
+    "ink_status": "ok",
+    "caption": "[-11/2,1/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "-11/2",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 113,
+    "expected": "(-1/2,41/2]",
+    "ink": "(-1/2,47/2]",
+    "ink_status": "ok",
+    "caption": "(-1/2,41/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "47/2",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 114,
+    "expected": "(4,13)",
+    "ink": "(4,13)",
+    "ink_status": "ok",
+    "caption": "[4,13)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "4",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 115,
+    "expected": "(-2,4]",
+    "ink": "(-2,4]",
+    "ink_status": "ok",
+    "caption": "(-4,4]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-2",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 116,
+    "expected": "[-1,3)",
+    "ink": "(-1,3)",
+    "ink_status": "ok",
+    "caption": "(-1,3)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-1",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": {
+      "x": "-1",
+      "source_contains": true,
+      "observed_contains": false
+    }
+  },
+  {
+    "page": 117,
+    "expected": "(-2,6]",
+    "ink": "[-2,6]",
+    "ink_status": "ok",
+    "caption": "(-4,6]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-2",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": {
+      "x": "-2",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 118,
+    "expected": "(-9,-4]",
+    "ink": null,
+    "ink_status": "expected two endpoint rings; observed 1",
+    "caption": "(-9,-4]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 119,
+    "expected": "(-5/2,0)",
+    "ink": "(-5/2,0)",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "ambiguous",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 120,
+    "expected": "[-1,6]",
+    "ink": "[-1,6]",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "missing",
+    "engines_agree": true,
+    "decision": "RESTORE_TEXT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 121,
+    "expected": "(-4,-1]",
+    "ink": "(-4,-1]",
+    "ink_status": "ok",
+    "caption": "(-4,-1]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 122,
+    "expected": "[-13/2,-3)",
+    "ink": "[-13/2,-3)",
+    "ink_status": "ok",
+    "caption": "[-13/2,-3)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 123,
+    "expected": "(-12,-21/2]",
+    "ink": "(-12,-21/2]",
+    "ink_status": "ok",
+    "caption": "(-12,-21/2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 124,
+    "expected": "[-3,1)",
+    "ink": "(-3,1)",
+    "ink_status": "ok",
+    "caption": "[-3,1)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "-3",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 125,
+    "expected": "[-4,2)",
+    "ink": "[-4,3)",
+    "ink_status": "ok",
+    "caption": "[-4,2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "2",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 126,
+    "expected": "[-5,7)",
+    "ink": "[-5,7)",
+    "ink_status": "ok",
+    "caption": "(-5,7)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-5",
+      "source_contains": true,
+      "observed_contains": false
+    }
+  },
+  {
+    "page": 127,
+    "expected": "[3/2,21/2)",
+    "ink": "[3/2,21/2)",
+    "ink_status": "ok",
+    "caption": "[-3/2,21/2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-3/2",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 128,
+    "expected": "[-3,3)",
+    "ink": "(-3,3)",
+    "ink_status": "ok",
+    "caption": "(-3,3)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-3",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": {
+      "x": "-3",
+      "source_contains": true,
+      "observed_contains": false
+    }
+  },
+  {
+    "page": 129,
+    "expected": "[-8,-6)",
+    "ink": "(-8,-6)",
+    "ink_status": "ok",
+    "caption": "[-9,-6)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-8",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": {
+      "x": "-9",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 130,
+    "expected": "(1,9)",
+    "ink": null,
+    "ink_status": "expected two endpoint rings; observed 1",
+    "caption": "(1,9)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 131,
+    "expected": "(-7,-4)",
+    "ink": "(-7,-4)",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "ambiguous",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 132,
+    "expected": "(-3,-3/2]",
+    "ink": "(-3,-3/2]",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "missing",
+    "engines_agree": true,
+    "decision": "RESTORE_TEXT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 133,
+    "expected": "(-7/2,1/2)",
+    "ink": "(-7/2,1/2)",
+    "ink_status": "ok",
+    "caption": "(-7/2,1/2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 134,
+    "expected": "(-5,-2)",
+    "ink": "(-5,-2)",
+    "ink_status": "ok",
+    "caption": "(-5,-2)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 135,
+    "expected": "[-1,3]",
+    "ink": "[-1,3]",
+    "ink_status": "ok",
+    "caption": "[-1,3]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RELEASE",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 136,
+    "expected": "(-9,5]",
+    "ink": "[-9,5]",
+    "ink_status": "ok",
+    "caption": "(-9,5]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "-9",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 137,
+    "expected": "[-4,0]",
+    "ink": "[-4,1]",
+    "ink_status": "ok",
+    "caption": "[-4,0]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REDRAW",
+    "ink_witness": {
+      "x": "1",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": null
+  },
+  {
+    "page": 138,
+    "expected": "[1,7)",
+    "ink": "[1,7)",
+    "ink_status": "ok",
+    "caption": "(1,7)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "1",
+      "source_contains": true,
+      "observed_contains": false
+    }
+  },
+  {
+    "page": 139,
+    "expected": "[-5,0)",
+    "ink": "[-5,0)",
+    "ink_status": "ok",
+    "caption": "[-6,0)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "RECAPTION",
+    "ink_witness": null,
+    "caption_witness": {
+      "x": "-6",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 140,
+    "expected": "[-2,2]",
+    "ink": "(-2,2]",
+    "ink_status": "ok",
+    "caption": "(-2,2]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-2",
+      "source_contains": true,
+      "observed_contains": false
+    },
+    "caption_witness": {
+      "x": "-2",
+      "source_contains": true,
+      "observed_contains": false
+    }
+  },
+  {
+    "page": 141,
+    "expected": "(-1,9]",
+    "ink": "[-1,9]",
+    "ink_status": "ok",
+    "caption": "(-3,9]",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "REPAIR_BOTH",
+    "ink_witness": {
+      "x": "-1",
+      "source_contains": false,
+      "observed_contains": true
+    },
+    "caption_witness": {
+      "x": "-1",
+      "source_contains": false,
+      "observed_contains": true
+    }
+  },
+  {
+    "page": 142,
+    "expected": "(-3,12)",
+    "ink": null,
+    "ink_status": "expected two endpoint rings; observed 1",
+    "caption": "(-3,12)",
+    "caption_status": "ok",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 143,
+    "expected": "[3,21]",
+    "ink": "[3,21]",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "ambiguous",
+    "engines_agree": true,
+    "decision": "INSPECT",
+    "ink_witness": null,
+    "caption_witness": null
+  },
+  {
+    "page": 144,
+    "expected": "(-7/2,11/2]",
+    "ink": "(-7/2,11/2]",
+    "ink_status": "ok",
+    "caption": null,
+    "caption_status": "missing",
+    "engines_agree": true,
+    "decision": "RESTORE_TEXT",
+    "ink_witness": null,
+    "caption_witness": null
+  }
+]
