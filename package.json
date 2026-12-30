@@ -1,0 +1,11 @@
+{
+  "name": "interval-witness",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/cli": "6.2.11"
+  }
+}
