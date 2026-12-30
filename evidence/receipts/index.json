@@ -1,0 +1,88 @@
+{
+  "pin": "a315b363e1390e4f7f66f85202130e7152f477baaee0b97c721f2f3475d49d0f",
+  "results": {
+    "RELEASE": {
+      "page": 1,
+      "decision": "RELEASE",
+      "query": "release independent agreement",
+      "rule": "contractmatch",
+      "object_id": "sha256-436898ec03cbb5d33ad0405752de33191a8854cfd97169127e7b291a51b9b9f8",
+      "receipt_id": "qr_2366998301264e9eb47bb484",
+      "bundle_name": "contractmatch.bundle.json",
+      "ink_witness": null,
+      "caption_witness": null
+    },
+    "REDRAW": {
+      "page": 4,
+      "decision": "REDRAW",
+      "query": "redraw plot caption",
+      "rule": "markerfix",
+      "object_id": "sha256-0e62865f5c13f44847110724f3bdb33eb90d5804b2c3e2433173362ac5948c25",
+      "receipt_id": "qr_289ddbfe4241481fb3862d13",
+      "bundle_name": "markerfix.bundle.json",
+      "ink_witness": {
+        "x": "-5/2",
+        "source_contains": false,
+        "observed_contains": true
+      },
+      "caption_witness": null
+    },
+    "RECAPTION": {
+      "page": 6,
+      "decision": "RECAPTION",
+      "query": "repair selectable mathematical caption",
+      "rule": "captionfix",
+      "object_id": "sha256-7edb44179ce547441c85324e916ae4e72ad5e4131e8c6cfc15eb7fa42e24c6e1",
+      "receipt_id": "qr_55e190874ee447d699520cbd",
+      "bundle_name": "captionfix.bundle.json",
+      "ink_witness": null,
+      "caption_witness": {
+        "x": "-7/2",
+        "source_contains": true,
+        "observed_contains": false
+      }
+    },
+    "REPAIR_BOTH": {
+      "page": 8,
+      "decision": "REPAIR_BOTH",
+      "query": "rebuild both mathematical channels",
+      "rule": "twinslip",
+      "object_id": "sha256-8fc0e2cdf4518d061b2b5a127f79fad0e1c9da63cfc7f6c967fccbb5876f2690",
+      "receipt_id": "qr_dd2febf0b2634b86a0308859",
+      "bundle_name": "twinslip.bundle.json",
+      "ink_witness": {
+        "x": "-3/2",
+        "source_contains": true,
+        "observed_contains": false
+      },
+      "caption_witness": {
+        "x": "-3/2",
+        "source_contains": true,
+        "observed_contains": false
+      }
+    },
+    "RESTORE_TEXT": {
+      "page": 12,
+      "decision": "RESTORE_TEXT",
+      "query": "restore absent text layer",
+      "rule": "lostlayer",
+      "object_id": "sha256-29fcf4dd2f86a51baf23117469a2d2f777e2ba9844e2d4936ff5422d355fc972",
+      "receipt_id": "qr_ebb4b816f9324012974f6cf1",
+      "bundle_name": "lostlayer.bundle.json",
+      "ink_witness": null,
+      "caption_witness": null
+    },
+    "INSPECT": {
+      "page": 10,
+      "decision": "INSPECT",
+      "query": "stop channel ambiguous",
+      "rule": "inkunread",
+      "object_id": "sha256-636a33743a2fde2ca5ba0f72f0fd17d04ea621fcc925253483fc26ab59f4f96b",
+      "receipt_id": "qr_b90660ed61464a60875197ba",
+      "bundle_name": "inkunread.bundle.json",
+      "ink_witness": null,
+      "caption_witness": null
+    }
+  },
+  "unrelated_query_hit_count": 0
+}
