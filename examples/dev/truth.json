@@ -1,0 +1,152 @@
+[
+  {
+    "page": 1,
+    "mode": "clean",
+    "decision": "RELEASE"
+  },
+  {
+    "page": 2,
+    "mode": "cosmetic",
+    "decision": "RELEASE"
+  },
+  {
+    "page": 3,
+    "mode": "reverse",
+    "decision": "RELEASE"
+  },
+  {
+    "page": 4,
+    "mode": "inkClosure",
+    "decision": "REDRAW"
+  },
+  {
+    "page": 5,
+    "mode": "inkCoordinate",
+    "decision": "REDRAW"
+  },
+  {
+    "page": 6,
+    "mode": "captionClosure",
+    "decision": "RECAPTION"
+  },
+  {
+    "page": 7,
+    "mode": "captionValue",
+    "decision": "RECAPTION"
+  },
+  {
+    "page": 8,
+    "mode": "sameWrong",
+    "decision": "REPAIR_BOTH"
+  },
+  {
+    "page": 9,
+    "mode": "divergentWrong",
+    "decision": "REPAIR_BOTH"
+  },
+  {
+    "page": 10,
+    "mode": "lostDot",
+    "decision": "INSPECT"
+  },
+  {
+    "page": 11,
+    "mode": "duplicateCaption",
+    "decision": "INSPECT"
+  },
+  {
+    "page": 12,
+    "mode": "noCaption",
+    "decision": "RESTORE_TEXT"
+  },
+  {
+    "page": 13,
+    "mode": "clean",
+    "decision": "RELEASE"
+  },
+  {
+    "page": 14,
+    "mode": "cosmetic",
+    "decision": "RELEASE"
+  },
+  {
+    "page": 15,
+    "mode": "reverse",
+    "decision": "RELEASE"
+  },
+  {
+    "page": 16,
+    "mode": "inkClosure",
+    "decision": "REDRAW"
+  },
+  {
+    "page": 17,
+    "mode": "inkCoordinate",
+    "decision": "REDRAW"
+  },
+  {
+    "page": 18,
+    "mode": "captionClosure",
+    "decision": "RECAPTION"
+  },
+  {
+    "page": 19,
+    "mode": "captionValue",
+    "decision": "RECAPTION"
+  },
+  {
+    "page": 20,
+    "mode": "sameWrong",
+    "decision": "REPAIR_BOTH"
+  },
+  {
+    "page": 21,
+    "mode": "divergentWrong",
+    "decision": "REPAIR_BOTH"
+  },
+  {
+    "page": 22,
+    "mode": "lostDot",
+    "decision": "INSPECT"
+  },
+  {
+    "page": 23,
+    "mode": "duplicateCaption",
+    "decision": "INSPECT"
+  },
+  {
+    "page": 24,
+    "mode": "noCaption",
+    "decision": "RESTORE_TEXT"
+  },
+  {
+    "page": 25,
+    "mode": "clean",
+    "decision": "RELEASE"
+  },
+  {
+    "page": 26,
+    "mode": "cosmetic",
+    "decision": "RELEASE"
+  },
+  {
+    "page": 27,
+    "mode": "reverse",
+    "decision": "RELEASE"
+  },
+  {
+    "page": 28,
+    "mode": "inkClosure",
+    "decision": "REDRAW"
+  },
+  {
+    "page": 29,
+    "mode": "inkCoordinate",
+    "decision": "REDRAW"
+  },
+  {
+    "page": 30,
+    "mode": "captionClosure",
+    "decision": "RECAPTION"
+  }
+]
