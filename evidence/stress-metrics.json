@@ -1,0 +1,29 @@
+{
+  "real_vector_edits": {
+    "erase_centerline": {
+      "decision": "INSPECT",
+      "reason": "band stroke missing or outside endpoints"
+    },
+    "overextend_line": {
+      "decision": "INSPECT",
+      "reason": "band stroke missing or outside endpoints"
+    },
+    "third_hollow_marker": {
+      "decision": "INSPECT",
+      "reason": "expected two endpoint rings; observed 3"
+    },
+    "undecidable_fill": {
+      "decision": "INSPECT",
+      "reason": "uncertain marker fill"
+    },
+    "harmless_margin_note": {
+      "decision": "RELEASE",
+      "reason": "ok"
+    }
+  },
+  "pdfium": {
+    "identical": 144,
+    "n": 144,
+    "differences": []
+  }
+}

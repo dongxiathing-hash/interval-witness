@@ -1,0 +1,20 @@
+{
+  "page": 1,
+  "expected": "[1/4,1)",
+  "ink": "[1/4,1]",
+  "ink_status": "ok",
+  "caption": "[1/4,1]",
+  "caption_status": "ok",
+  "engines_agree": true,
+  "decision": "REPAIR_BOTH",
+  "ink_witness": {
+    "x": "1",
+    "source_contains": false,
+    "observed_contains": true
+  },
+  "caption_witness": {
+    "x": "1",
+    "source_contains": false,
+    "observed_contains": true
+  }
+}

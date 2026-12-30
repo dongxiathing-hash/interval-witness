@@ -1,0 +1,41 @@
+{
+  "dev": {
+    "charts.pdf": {
+      "shipped_sha256": "7435dce5d1d62b752e72238482d24cf4e2ab1a3381e5cf6dc2ca3ec07d6a1082",
+      "regenerated_sha256": "7435dce5d1d62b752e72238482d24cf4e2ab1a3381e5cf6dc2ca3ec07d6a1082",
+      "byte_identical": true
+    },
+    "contract.json": {
+      "shipped_sha256": "2b393c4740fc43ae202ff9f7ae150e722ae41ebf19fbd036ad9791afc56f7185",
+      "regenerated_sha256": "2b393c4740fc43ae202ff9f7ae150e722ae41ebf19fbd036ad9791afc56f7185",
+      "byte_identical": true
+    },
+    "truth.json": {
+      "shipped_sha256": "f0eed6a035eb82f45d85d575c224ac5815f1d7351e2a636f2bb7f44071bfc0db",
+      "regenerated_sha256": "f0eed6a035eb82f45d85d575c224ac5815f1d7351e2a636f2bb7f44071bfc0db",
+      "byte_identical": true
+    }
+  },
+  "transfer": {
+    "charts.pdf": {
+      "shipped_sha256": "4232a10983f1517324429d0fde008dd2f9e361ba88f6db45e2a8badc7b58de42",
+      "regenerated_sha256": "4232a10983f1517324429d0fde008dd2f9e361ba88f6db45e2a8badc7b58de42",
+      "byte_identical": true
+    },
+    "contract.json": {
+      "shipped_sha256": "81ec873d816288c159c095e42b013d423a3fcff1b7017a4cb5305ed92a787dec",
+      "regenerated_sha256": "81ec873d816288c159c095e42b013d423a3fcff1b7017a4cb5305ed92a787dec",
+      "byte_identical": true
+    },
+    "truth.json": {
+      "shipped_sha256": "bb4ba3cdfe6d118a364868bd167365e831886e71e3e9396e52d60813db3e0608",
+      "regenerated_sha256": "bb4ba3cdfe6d118a364868bd167365e831886e71e3e9396e52d60813db3e0608",
+      "byte_identical": true
+    }
+  },
+  "pack": {
+    "shipped_sha256": "a315b363e1390e4f7f66f85202130e7152f477baaee0b97c721f2f3475d49d0f",
+    "rebuilt_sha256": "a315b363e1390e4f7f66f85202130e7152f477baaee0b97c721f2f3475d49d0f",
+    "same_bytes": true
+  }
+}

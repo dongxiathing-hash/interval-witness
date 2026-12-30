@@ -1,0 +1,102 @@
+{
+  "dev": {
+    "text_only": {
+      "correct": 22,
+      "n": 30,
+      "false_releases": 8,
+      "false_holds": 0,
+      "accuracy": 0.73333
+    },
+    "ink_only": {
+      "correct": 21,
+      "n": 30,
+      "false_releases": 9,
+      "false_holds": 0,
+      "accuracy": 0.7
+    },
+    "ink_caption_agreement": {
+      "correct": 28,
+      "n": 30,
+      "false_releases": 2,
+      "false_holds": 0,
+      "accuracy": 0.93333
+    },
+    "always_hold": {
+      "correct": 21,
+      "n": 30,
+      "false_releases": 0,
+      "false_holds": 9,
+      "accuracy": 0.7
+    },
+    "dual_source_audit": {
+      "correct": 30,
+      "n": 30,
+      "false_releases": 0,
+      "false_holds": 0,
+      "accuracy": 1.0
+    },
+    "exact_action": {
+      "correct": 30,
+      "n": 30,
+      "renderers_agree": 30,
+      "concrete_channel_witnesses": 19
+    }
+  },
+  "transfer": {
+    "text_only": {
+      "correct": 108,
+      "n": 144,
+      "false_releases": 36,
+      "false_holds": 0,
+      "accuracy": 0.75
+    },
+    "ink_only": {
+      "correct": 96,
+      "n": 144,
+      "false_releases": 48,
+      "false_holds": 0,
+      "accuracy": 0.66667
+    },
+    "ink_caption_agreement": {
+      "correct": 132,
+      "n": 144,
+      "false_releases": 12,
+      "false_holds": 0,
+      "accuracy": 0.91667
+    },
+    "always_hold": {
+      "correct": 108,
+      "n": 144,
+      "false_releases": 0,
+      "false_holds": 36,
+      "accuracy": 0.75
+    },
+    "dual_source_audit": {
+      "correct": 144,
+      "n": 144,
+      "false_releases": 0,
+      "false_holds": 0,
+      "accuracy": 1.0
+    },
+    "exact_action": {
+      "correct": 144,
+      "n": 144,
+      "renderers_agree": 144,
+      "concrete_channel_witnesses": 96
+    }
+  },
+  "pdf_lifecycle": {
+    "saved_single_page": "RELEASE",
+    "raster_reprint": "RESTORE_TEXT",
+    "outlined_caption": "RESTORE_TEXT",
+    "wrong_page_geometry": "INSPECT",
+    "both_unreadable": "INSPECT",
+    "missing_pages": "PDF page count does not match manifest"
+  },
+  "rational_witness": {
+    "ordered_pairs": 3600,
+    "different_with_verified_witness": 3540,
+    "canonical_notations": 2
+  },
+  "replays": "identical full observations from a clean working directory; both corpora"
+}
