@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340pt" height="190pt" viewBox="0 0 340 190" role="img" aria-labelledby="ttl desc">
+  <title id="ttl">North Bench reference range</title>
+  <desc id="desc">Original illustrative calibration worksheet. The printed band and caption are intentionally both wrong at one boundary.</desc>
+  <rect width="340" height="190" fill="white"/>
+  <g font-family="sans-serif" fill="#222">
+    <text x="41" y="32" font-size="14" font-weight="bold">NORTH BENCH / RANGE CARD</text>
+    <text x="41" y="47" font-size="8">Module R-02  ·  Normalized reference level  ·  Example only</text>
+  </g>
+  <path d="M 45 94 H 295" stroke="#aaa" stroke-width=".6"/>
+  <path d="M 95 94 H 245" stroke="#282828" stroke-width="2.2"/>
+  <g stroke="#1a1a1a" stroke-width="1.4" fill="#111">
+    <circle cx="95" cy="94" r="5"/>
+    <circle cx="245" cy="94" r="5"/>
+  </g>
+  <path d="M45 104v4 M95 104v4 M145 104v4 M195 104v4 M245 104v4 M295 104v4" stroke="#666" stroke-width=".75"/>
+  <g fill="#222" font-size="8" font-family="sans-serif" text-anchor="middle">
+    <text x="45" y="121">0.0</text><text x="95" y="121">0.25</text>
+    <text x="145" y="121">0.5</text><text x="195" y="121">0.75</text>
+    <text x="245" y="121">1.0</text><text x="295" y="121">1.25</text>
+  </g>
+  <text x="41" y="164" font-size="11" font-family="sans-serif" fill="#222">Band: [0.25, 1]</text>
+</svg>

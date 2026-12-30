@@ -1,0 +1,4 @@
+{
+  "format":"interval-witness-v1",
+  "rows":[{"page":1,"width":340,"height":190,"axis":[45,295,94,"0","5/4",6],"radius":5,"expected":"[1/4,1)"}]
+}
